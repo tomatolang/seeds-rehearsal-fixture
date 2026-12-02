@@ -1,0 +1,5 @@
+[seed]
+name = "seeds-smoke-dec01/hello"
+version = "1.0.0"
+tomato = "0.51"
+modules = ["hello"]
